@@ -89,7 +89,7 @@
 
 
 /* components/image-card.blade.phpのstyle */
-.product-card {
+.image-card {
     width: 360px;
     margin: 20px auto;
     box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.2);
